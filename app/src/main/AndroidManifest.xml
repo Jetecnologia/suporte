@@ -51,7 +51,7 @@
                 android:value="Exibe uma pagina web sobreposta aos outros apps da TV" />
         </service>
 
-        <!-- Permite controlar por ADB: am broadcast -a br.com.jetecnologia.suporte.SHOW --es url "https://..." -->
+        <!-- Liga a sobreposicao no boot e aceita comandos por ADB (ver README) -->
         <receiver
             android:name=".CommandReceiver"
             android:exported="true">
